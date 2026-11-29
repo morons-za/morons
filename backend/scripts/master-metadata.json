@@ -1,8 +1,17 @@
 {
-  "generated": "2026-11-29T15:26:57.063Z",
-  "totalFiles": 2092,
-  "validFlights": 2092,
+  "generated": "2026-11-29T23:57:00.890Z",
+  "totalFiles": 2093,
+  "validFlights": 2093,
   "flights": [
+    {
+      "filename": "2026-11-29-ZT-RMP-42c6c87b.kml",
+      "registration": "ZT-RMP",
+      "date": "2026-11-29",
+      "time": "15:51",
+      "owner": "Aerios Global Aviation",
+      "imageUrl": "./aircraft-images/ZT-RMP.jpg",
+      "fileSizeMB": 0
+    },
     {
       "filename": "2026-11-29-ZT-RMP-42c6a9db.kml",
       "registration": "ZT-RMP",

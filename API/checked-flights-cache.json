@@ -159,11 +159,6 @@
     "incursions": 0,
     "checkedAt": "2026-11-16T15:33:00.974Z"
   },
-  "42225d63": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-10-15T16:48:10.785Z"
-  },
   "42259bba": {
     "violation": true,
     "incursions": 11,
@@ -2698,5 +2693,10 @@
     "violation": true,
     "incursions": 1,
     "checkedAt": "2026-11-29T15:26:40.695Z"
+  },
+  "42c6c87b": {
+    "violation": true,
+    "incursions": 1,
+    "checkedAt": "2026-11-29T23:56:55.075Z"
   }
 }
