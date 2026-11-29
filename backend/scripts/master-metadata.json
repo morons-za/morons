@@ -1,8 +1,26 @@
 {
-  "generated": "2026-11-28T23:34:35.940Z",
-  "totalFiles": 2090,
-  "validFlights": 2090,
+  "generated": "2026-11-29T15:26:57.063Z",
+  "totalFiles": 2092,
+  "validFlights": 2092,
   "flights": [
+    {
+      "filename": "2026-11-29-ZT-RMP-42c6a9db.kml",
+      "registration": "ZT-RMP",
+      "date": "2026-11-29",
+      "time": "15:09",
+      "owner": "Aerios Global Aviation",
+      "imageUrl": "./aircraft-images/ZT-RMP.jpg",
+      "fileSizeMB": 0.01
+    },
+    {
+      "filename": "2026-11-29-ZT-HOT-42c639a9.kml",
+      "registration": "ZT-HOT",
+      "date": "2026-11-29",
+      "time": "12:32",
+      "owner": "Cape Town Helicopters",
+      "imageUrl": "./aircraft-images/ZT-HOT.jpg",
+      "fileSizeMB": 0.01
+    },
     {
       "filename": "2026-11-28-ZS-HIE-42c31fb4.kml",
       "registration": "ZS-HIE",
