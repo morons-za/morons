@@ -1,8 +1,53 @@
 {
-  "generated": "2026-11-30T18:59:37.069Z",
-  "totalFiles": 2097,
-  "validFlights": 2097,
+  "generated": "2026-12-02T02:02:14.258Z",
+  "totalFiles": 2103,
+  "validFlights": 2103,
   "flights": [
+    {
+      "filename": "2026-12-01-ZS-HIE-42cc8c43.kml",
+      "registration": "ZS-HIE",
+      "date": "2026-12-01",
+      "time": "08:32",
+      "owner": "Cape Town Helicopters",
+      "imageUrl": "./aircraft-images/ZS-HIE.jpg",
+      "fileSizeMB": 0.04
+    },
+    {
+      "filename": "2026-12-01-ZS-HGD-42cc8015.kml",
+      "registration": "ZS-HGD",
+      "date": "2026-12-01",
+      "time": "08:07",
+      "owner": "Sport Helicopters",
+      "imageUrl": "./aircraft-images/ZS-HGD.jpg",
+      "fileSizeMB": 0.03
+    },
+    {
+      "filename": "2026-12-01-ZS-HBO-42cc71c3.kml",
+      "registration": "ZS-HBO",
+      "date": "2026-12-01",
+      "time": "07:38",
+      "owner": "Cape Town Helicopters",
+      "imageUrl": "./aircraft-images/ZS-HBO.jpg",
+      "fileSizeMB": 0.01
+    },
+    {
+      "filename": "2026-12-01-ZS-HBO-42cc55bc.kml",
+      "registration": "ZS-HBO",
+      "date": "2026-12-01",
+      "time": "06:39",
+      "owner": "Cape Town Helicopters",
+      "imageUrl": "./aircraft-images/ZS-HBO.jpg",
+      "fileSizeMB": 0.01
+    },
+    {
+      "filename": "2026-12-01-ZS-HIE-42cc2b76.kml",
+      "registration": "ZS-HIE",
+      "date": "2026-12-01",
+      "time": "05:10",
+      "owner": "Cape Town Helicopters",
+      "imageUrl": "./aircraft-images/ZS-HIE.jpg",
+      "fileSizeMB": 0.01
+    },
     {
       "filename": "2026-11-30-ZS-HGD-42ca2383.kml",
       "registration": "ZS-HGD",
@@ -38,6 +83,15 @@
       "owner": "Cape Town Helicopters",
       "imageUrl": "./aircraft-images/ZT-RNW.jpg",
       "fileSizeMB": 0.08
+    },
+    {
+      "filename": "2026-11-30-ZT-RMS-42c8c2a1.kml",
+      "registration": "ZT-RMS",
+      "date": "2026-11-30",
+      "time": "06:06",
+      "owner": "Cape Town Helicopters",
+      "imageUrl": "./aircraft-images/ZT-RMS.jpg",
+      "fileSizeMB": 0.01
     },
     {
       "filename": "2026-11-29-ZT-RMP-42c6c87b.kml",
