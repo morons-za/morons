@@ -1652,6 +1652,25 @@
       "approve_expires": "2026-12-09T02:02:08.489Z",
       "reject_token": "3ec159f82b1124613e1ccb8243f48512ae8573bbef44558d95b6587c91ef6b49",
       "reject_expires": "2026-12-09T02:02:08.489Z"
+    },
+    {
+      "flight_id": "42d015cd",
+      "filename": "2026-12-02-ZT-RNW-42d015cd.kml",
+      "registration": "ZT-RNW",
+      "date": "2026-12-02",
+      "time": "07:15",
+      "incursions": 5,
+      "classification": "no_track_data",
+      "maxGapKm": 0,
+      "avgSegmentKm": 0,
+      "totalSegments": 0,
+      "gapCount": 0,
+      "reason": "no_track_data",
+      "detected_at": "2026-12-03T06:58:31.288Z",
+      "approve_token": "c325a715937fedafc719097e1631efcd9149bf695d9ad80ccfd97cea47e25097",
+      "approve_expires": "2026-12-10T06:58:31.288Z",
+      "reject_token": "cdb4b553459ed640f13cb2985f1582ac5bc13dc7a84e3362b23b5ed691c0215c",
+      "reject_expires": "2026-12-10T06:58:31.288Z"
     }
   ],
   "decisions": [
