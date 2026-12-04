@@ -1671,6 +1671,25 @@
       "approve_expires": "2026-12-10T06:58:31.288Z",
       "reject_token": "cdb4b553459ed640f13cb2985f1582ac5bc13dc7a84e3362b23b5ed691c0215c",
       "reject_expires": "2026-12-10T06:58:31.288Z"
+    },
+    {
+      "flight_id": "42d4493b",
+      "filename": "2026-12-03-ZS-HGD-42d4493b.kml",
+      "registration": "ZS-HGD",
+      "date": "2026-12-03",
+      "time": "10:40",
+      "incursions": 4,
+      "classification": "no_track_data",
+      "maxGapKm": 0,
+      "avgSegmentKm": 0,
+      "totalSegments": 0,
+      "gapCount": 0,
+      "reason": "no_track_data",
+      "detected_at": "2026-12-04T07:46:33.198Z",
+      "approve_token": "33365e2de50e1690e3aff23139fb1cff658d05610a64dc0152760aa5323af5ba",
+      "approve_expires": "2026-12-11T07:46:33.198Z",
+      "reject_token": "eab8bfacc85af07e8e5c74e796c6885e767a0dee016fcf65df0e3fdfd67e7ead",
+      "reject_expires": "2026-12-11T07:46:33.198Z"
     }
   ],
   "decisions": [
