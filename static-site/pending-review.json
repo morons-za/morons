@@ -1690,6 +1690,25 @@
       "approve_expires": "2026-12-11T07:46:33.198Z",
       "reject_token": "eab8bfacc85af07e8e5c74e796c6885e767a0dee016fcf65df0e3fdfd67e7ead",
       "reject_expires": "2026-12-11T07:46:33.198Z"
+    },
+    {
+      "flight_id": "42db3555",
+      "filename": "2026-12-05-ZS-HIM-42db3555.kml",
+      "registration": "ZS-HIM",
+      "date": "2026-12-05",
+      "time": "09:58",
+      "incursions": 1,
+      "classification": "no_track_data",
+      "maxGapKm": 0,
+      "avgSegmentKm": 0,
+      "totalSegments": 0,
+      "gapCount": 0,
+      "reason": "no_track_data",
+      "detected_at": "2026-12-05T15:30:37.631Z",
+      "approve_token": "dfeecdd2923a7153094bbb467fc2c2c0a957cc33dd4bb3f18d54b2aaac34c1a2",
+      "approve_expires": "2026-12-12T15:30:37.631Z",
+      "reject_token": "6fe0f2143080ecfc352e1357058ac6b3b8898f86fcd3c5894ebdea87e6a7f2a3",
+      "reject_expires": "2026-12-12T15:30:37.631Z"
     }
   ],
   "decisions": [
