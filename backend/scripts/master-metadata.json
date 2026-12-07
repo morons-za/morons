@@ -1,8 +1,71 @@
 {
-  "generated": "2026-12-06T15:33:18.272Z",
-  "totalFiles": 2124,
-  "validFlights": 2124,
+  "generated": "2026-12-07T19:04:15.389Z",
+  "totalFiles": 2131,
+  "validFlights": 2131,
   "flights": [
+    {
+      "filename": "2026-12-07-ZS-HIM-42e1cb8d.kml",
+      "registration": "ZS-HIM",
+      "date": "2026-12-07",
+      "time": "13:59",
+      "owner": "Cape Town Helicopters",
+      "imageUrl": "./aircraft-images/ZS-HIM.jpg",
+      "fileSizeMB": 0.01
+    },
+    {
+      "filename": "2026-12-07-ZT-RNW-42e1b876.kml",
+      "registration": "ZT-RNW",
+      "date": "2026-12-07",
+      "time": "13:34",
+      "owner": "Cape Town Helicopters",
+      "imageUrl": "./aircraft-images/ZT-RNW.jpg",
+      "fileSizeMB": 0.01
+    },
+    {
+      "filename": "2026-12-07-ZS-HIM-42e18921.kml",
+      "registration": "ZS-HIM",
+      "date": "2026-12-07",
+      "time": "12:28",
+      "owner": "Cape Town Helicopters",
+      "imageUrl": "./aircraft-images/ZS-HIM.jpg",
+      "fileSizeMB": 0.03
+    },
+    {
+      "filename": "2026-12-07-ZT-RNW-42e1092e.kml",
+      "registration": "ZT-RNW",
+      "date": "2026-12-07",
+      "time": "08:31",
+      "owner": "Cape Town Helicopters",
+      "imageUrl": "./aircraft-images/ZT-RNW.jpg",
+      "fileSizeMB": 0.01
+    },
+    {
+      "filename": "2026-12-07-ZT-RMP-42e1070e.kml",
+      "registration": "ZT-RMP",
+      "date": "2026-12-07",
+      "time": "08:26",
+      "owner": "Aerios Global Aviation",
+      "imageUrl": "./aircraft-images/ZT-RMP.jpg",
+      "fileSizeMB": 0.02
+    },
+    {
+      "filename": "2026-12-07-ZS-HGD-42e0eeee.kml",
+      "registration": "ZS-HGD",
+      "date": "2026-12-07",
+      "time": "07:34",
+      "owner": "Sport Helicopters",
+      "imageUrl": "./aircraft-images/ZS-HGD.jpg",
+      "fileSizeMB": 0.04
+    },
+    {
+      "filename": "2026-12-07-ZS-RTG-42e0e573.kml",
+      "registration": "ZS-RTG",
+      "date": "2026-12-07",
+      "time": "07:12",
+      "owner": "Cape Town Helicopters",
+      "imageUrl": "./aircraft-images/ZS-RTG.jpg",
+      "fileSizeMB": 0.11
+    },
     {
       "filename": "2026-12-06-ZT-RNW-42debda2.kml",
       "registration": "ZT-RNW",

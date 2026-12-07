@@ -1709,6 +1709,25 @@
       "approve_expires": "2026-12-12T15:30:37.631Z",
       "reject_token": "6fe0f2143080ecfc352e1357058ac6b3b8898f86fcd3c5894ebdea87e6a7f2a3",
       "reject_expires": "2026-12-12T15:30:37.631Z"
+    },
+    {
+      "flight_id": "42e13d28",
+      "filename": "2026-12-07-ZS-HMB-42e13d28.kml",
+      "registration": "ZS-HMB",
+      "date": "2026-12-07",
+      "time": "10:18",
+      "incursions": 2,
+      "classification": "no_track_data",
+      "maxGapKm": 0,
+      "avgSegmentKm": 0,
+      "totalSegments": 0,
+      "gapCount": 0,
+      "reason": "no_track_data",
+      "detected_at": "2026-12-07T19:03:55.054Z",
+      "approve_token": "10d0ed1d9522e70a2c286fac9dbf0b0b6acf458793d0818da7e59ed906243e17",
+      "approve_expires": "2026-12-14T19:03:55.054Z",
+      "reject_token": "8ef04156749badb100c42d4d6d403d8c7d52218a7f5fd6a446404e6b3afb2040",
+      "reject_expires": "2026-12-14T19:03:55.054Z"
     }
   ],
   "decisions": [
