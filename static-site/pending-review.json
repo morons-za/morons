@@ -1728,6 +1728,25 @@
       "approve_expires": "2026-12-14T19:03:55.054Z",
       "reject_token": "8ef04156749badb100c42d4d6d403d8c7d52218a7f5fd6a446404e6b3afb2040",
       "reject_expires": "2026-12-14T19:03:55.054Z"
+    },
+    {
+      "flight_id": "42e4ae1d",
+      "filename": "2026-12-08-ZS-RTG-42e4ae1d.kml",
+      "registration": "ZS-RTG",
+      "date": "2026-12-08",
+      "time": "09:15",
+      "incursions": 6,
+      "classification": "no_track_data",
+      "maxGapKm": 0,
+      "avgSegmentKm": 0,
+      "totalSegments": 0,
+      "gapCount": 0,
+      "reason": "no_track_data",
+      "detected_at": "2026-12-08T18:05:26.642Z",
+      "approve_token": "6d2156445cb1151c40cbe41d12922f781206c8098674c46940238c2b46b53014",
+      "approve_expires": "2026-12-15T18:05:26.642Z",
+      "reject_token": "835ad04837730eabf304b990444cd72b3f1d091ebe52baf13deb1ddc3e45a4fe",
+      "reject_expires": "2026-12-15T18:05:26.642Z"
     }
   ],
   "decisions": [

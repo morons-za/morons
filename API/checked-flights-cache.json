@@ -1,9 +1,4 @@
 {
-  "42449466": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-10-24T10:45:32.430Z"
-  },
   "42484843": {
     "violation": true,
     "incursions": 1,
@@ -133,36 +128,6 @@
     "violation": false,
     "incursions": 0,
     "checkedAt": "2026-11-16T15:33:00.974Z"
-  },
-  "4244aad6": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-10-24T10:45:32.430Z"
-  },
-  "4244cc77": {
-    "violation": true,
-    "incursions": 2,
-    "checkedAt": "2026-10-24T10:45:32.430Z"
-  },
-  "424480a2": {
-    "violation": true,
-    "incursions": 6,
-    "checkedAt": "2026-10-24T10:45:32.430Z"
-  },
-  "4244f76f": {
-    "violation": true,
-    "incursions": 1,
-    "checkedAt": "2026-10-24T15:47:43.387Z"
-  },
-  "4244bd59": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-10-24T15:47:43.387Z"
-  },
-  "42455dc7": {
-    "violation": true,
-    "incursions": 9,
-    "checkedAt": "2026-10-24T15:47:43.387Z"
   },
   "4247ebd6": {
     "violation": false,
@@ -2893,5 +2858,65 @@
     "violation": false,
     "incursions": 0,
     "checkedAt": "2026-12-07T19:03:04.778Z"
+  },
+  "42e4dad7": {
+    "violation": true,
+    "incursions": 11,
+    "checkedAt": "2026-12-08T18:04:26.930Z"
+  },
+  "42e4c776": {
+    "violation": true,
+    "incursions": 1,
+    "checkedAt": "2026-12-08T18:04:26.930Z"
+  },
+  "42e469b8": {
+    "violation": false,
+    "incursions": 0,
+    "checkedAt": "2026-12-08T18:04:26.930Z"
+  },
+  "42e48cf4": {
+    "violation": true,
+    "incursions": 1,
+    "checkedAt": "2026-12-08T18:04:26.930Z"
+  },
+  "42e4ac4f": {
+    "violation": true,
+    "incursions": 1,
+    "checkedAt": "2026-12-08T18:04:26.930Z"
+  },
+  "42e4c867": {
+    "violation": false,
+    "incursions": 0,
+    "checkedAt": "2026-12-08T18:04:26.930Z"
+  },
+  "42e561f3": {
+    "violation": false,
+    "incursions": 0,
+    "checkedAt": "2026-12-08T18:04:26.930Z"
+  },
+  "42e53b60": {
+    "violation": false,
+    "incursions": 0,
+    "checkedAt": "2026-12-08T18:04:26.930Z"
+  },
+  "42e4ae1d": {
+    "violation": true,
+    "incursions": 6,
+    "checkedAt": "2026-12-08T18:04:26.930Z"
+  },
+  "42e597a8": {
+    "violation": true,
+    "incursions": 6,
+    "checkedAt": "2026-12-08T18:04:26.930Z"
+  },
+  "42e476dd": {
+    "violation": true,
+    "incursions": 4,
+    "checkedAt": "2026-12-08T18:04:26.930Z"
+  },
+  "42e4e5ca": {
+    "violation": true,
+    "incursions": 3,
+    "checkedAt": "2026-12-08T18:04:26.930Z"
   }
 }
