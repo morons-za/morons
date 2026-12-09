@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>FR24 42e83e96 - Optimised</name>
+    <description><![CDATA[Optimised flight path with 39 points (decimated from 192 original points). Source format: Standard KML]]></description>
+    
+    <Style id="flightPath">
+      <LineStyle>
+        <color>ffff0000</color>
+        <width>3</width>
+      </LineStyle>
+    </Style>
+    
+    <Placemark>
+      <name>Flight Path</name>
+      <description><![CDATA[Optimized flight path]]></description>
+      <styleUrl>#flightPath</styleUrl>
+      <LineString>
+        <extrude>1</extrude>
+        <tessellate>1</tessellate>
+        <altitudeMode>absolute</altitudeMode>
+        <coordinates>
+          18.59242,-33.91145,0 18.40411,-33.88016,0 18.38983,-33.88567,0 18.37802,-33.89334,0 18.36663,-33.90108,0 18.3603,-33.90661,0 18.3569,-33.9123,0 18.35153,-33.91806,0 18.62199,-33.91607,0 18.64392,-33.89893,0 18.38844,-33.88064,0 18.3807,-33.88631,0 18.40913,-33.8836,0 18.36039,-33.90699,0 18.3596,-33.9127,0 18.35171,-33.92108,0 18.33024,-33.99329,0 18.32613,-34.00061,0 18.32231,-34.0072,0 18.32329,-34.01488,0 18.32845,-34.02176,0 18.33112,-34.02719,0 18.33383,-34.03332,0 18.33659,-34.03983,0 18.33706,-34.04667,0 18.32914,-34.05192,0 18.31361,-34.04665,0 18.31871,-34.04074,0 18.32167,-34.0348,0 18.32313,-34.02815,0 18.32542,-34.02123,0 18.32883,-34.01449,0 18.33057,-34.00688,0 18.33466,-34.00021,0 18.33835,-33.99186,0 18.59653,-33.91232,0 18.61685,-33.91041,0 18.38593,-33.88795,0 18.64242,-33.8987,0
+        </coordinates>
+      </LineString>
+    </Placemark>
+  </Document>
+</kml>
