@@ -1,14 +1,4 @@
 {
-  "42531317": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-10-28T12:38:03.302Z"
-  },
-  "42538901": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-10-28T12:38:03.302Z"
-  },
   "42549954": {
     "violation": false,
     "incursions": 0,
@@ -123,46 +113,6 @@
     "violation": false,
     "incursions": 0,
     "checkedAt": "2026-11-16T15:33:00.974Z"
-  },
-  "42533d9c": {
-    "violation": true,
-    "incursions": 3,
-    "checkedAt": "2026-10-28T12:38:03.302Z"
-  },
-  "4254097d": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-10-28T12:38:03.302Z"
-  },
-  "4253be5f": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-10-28T12:38:03.302Z"
-  },
-  "4252e7d2": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-10-28T12:38:03.302Z"
-  },
-  "42532f7f": {
-    "violation": true,
-    "incursions": 11,
-    "checkedAt": "2026-10-28T12:38:03.302Z"
-  },
-  "425342e1": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-10-28T12:38:03.302Z"
-  },
-  "42536f66": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-10-28T12:38:03.302Z"
-  },
-  "4253960d": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-10-28T12:38:03.302Z"
   },
   "4254bf89": {
     "violation": false,
@@ -3048,5 +2998,55 @@
     "violation": false,
     "incursions": 0,
     "checkedAt": "2026-12-11T23:14:27.852Z"
+  },
+  "42f3d6fc": {
+    "violation": false,
+    "incursions": 0,
+    "checkedAt": "2026-12-12T21:58:32.909Z"
+  },
+  "42f3c287": {
+    "violation": true,
+    "incursions": 7,
+    "checkedAt": "2026-12-12T21:58:32.909Z"
+  },
+  "42f3a4b7": {
+    "violation": false,
+    "incursions": 0,
+    "checkedAt": "2026-12-12T21:58:32.909Z"
+  },
+  "42f3c242": {
+    "violation": true,
+    "incursions": 3,
+    "checkedAt": "2026-12-12T21:58:32.909Z"
+  },
+  "42f3dbb9": {
+    "violation": false,
+    "incursions": 0,
+    "checkedAt": "2026-12-12T21:58:32.909Z"
+  },
+  "42f4049a": {
+    "violation": false,
+    "incursions": 0,
+    "checkedAt": "2026-12-12T21:58:32.909Z"
+  },
+  "42f490b1": {
+    "violation": false,
+    "incursions": 0,
+    "checkedAt": "2026-12-12T21:58:32.909Z"
+  },
+  "42f4ada3": {
+    "violation": false,
+    "incursions": 0,
+    "checkedAt": "2026-12-12T21:58:32.909Z"
+  },
+  "42f3a64c": {
+    "violation": true,
+    "incursions": 3,
+    "checkedAt": "2026-12-12T21:58:32.909Z"
+  },
+  "42f3a1bf": {
+    "violation": true,
+    "incursions": 2,
+    "checkedAt": "2026-12-12T21:58:32.909Z"
   }
 }

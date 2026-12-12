@@ -1766,6 +1766,25 @@
       "approve_expires": "2026-12-17T22:25:47.829Z",
       "reject_token": "e0a18485aab44a30091d43196561492423219a1f3cfafcee88c14ccc34b03c5c",
       "reject_expires": "2026-12-17T22:25:47.830Z"
+    },
+    {
+      "flight_id": "42f3a1bf",
+      "filename": "2026-12-12-ZT-HOT-42f3a1bf.kml",
+      "registration": "ZT-HOT",
+      "date": "2026-12-12",
+      "time": "09:06",
+      "incursions": 2,
+      "classification": "gap_only",
+      "maxGapKm": 20.21,
+      "avgSegmentKm": 0.16,
+      "totalSegments": 925,
+      "gapCount": 2,
+      "reason": "gap_only_violation",
+      "detected_at": "2026-12-12T21:59:23.174Z",
+      "approve_token": "18179f14a573507ecb9fe28ff51196503d0b162fcbe6faef93abea81f873ac31",
+      "approve_expires": "2026-12-19T21:59:23.173Z",
+      "reject_token": "2f360ebfd9142c754675a092d81f6e0761abfc7ce39931197ebbdc8a2bb20adb",
+      "reject_expires": "2026-12-19T21:59:23.174Z"
     }
   ],
   "decisions": [
