@@ -1,8 +1,44 @@
 {
-  "generated": "2026-12-12T21:59:24.388Z",
-  "totalFiles": 2162,
-  "validFlights": 2162,
+  "generated": "2026-12-13T21:17:46.712Z",
+  "totalFiles": 2166,
+  "validFlights": 2166,
   "flights": [
+    {
+      "filename": "2026-12-13-ZS-HBO-42f6a1d1.kml",
+      "registration": "ZS-HBO",
+      "date": "2026-12-13",
+      "time": "06:44",
+      "owner": "Cape Town Helicopters",
+      "imageUrl": "./aircraft-images/ZS-HBO.jpg",
+      "fileSizeMB": 0.03
+    },
+    {
+      "filename": "2026-12-13-ZS-HIE-42f6a203.kml",
+      "registration": "ZS-HIE",
+      "date": "2026-12-13",
+      "time": "06:44",
+      "owner": "Cape Town Helicopters",
+      "imageUrl": "./aircraft-images/ZS-HIE.jpg",
+      "fileSizeMB": 0.02
+    },
+    {
+      "filename": "2026-12-13-ZS-RTG-42f6a1bb.kml",
+      "registration": "ZS-RTG",
+      "date": "2026-12-13",
+      "time": "06:43",
+      "owner": "Cape Town Helicopters",
+      "imageUrl": "./aircraft-images/ZS-RTG.jpg",
+      "fileSizeMB": 0.08
+    },
+    {
+      "filename": "2026-12-13-ZT-HOT-42f6a059.kml",
+      "registration": "ZT-HOT",
+      "date": "2026-12-13",
+      "time": "06:40",
+      "owner": "Cape Town Helicopters",
+      "imageUrl": "./aircraft-images/ZT-HOT.jpg",
+      "fileSizeMB": 0.05
+    },
     {
       "filename": "2026-12-12-ZS-HGD-42f3c287.kml",
       "registration": "ZS-HGD",
