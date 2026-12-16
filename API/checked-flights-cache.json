@@ -1,9 +1,4 @@
 {
-  "42636545": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-11-01T21:57:48.721Z"
-  },
   "42657660": {
     "violation": false,
     "incursions": 0,
@@ -103,21 +98,6 @@
     "violation": true,
     "incursions": 1,
     "checkedAt": "2026-12-16T17:02:52.146Z"
-  },
-  "42634f72": {
-    "violation": true,
-    "incursions": 2,
-    "checkedAt": "2026-11-01T21:57:48.721Z"
-  },
-  "426378c9": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-11-01T21:57:48.721Z"
-  },
-  "4263379a": {
-    "violation": true,
-    "incursions": 2,
-    "checkedAt": "2026-11-01T21:57:48.721Z"
   },
   "4265a6ca": {
     "violation": true,
