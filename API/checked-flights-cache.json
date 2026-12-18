@@ -1,14 +1,4 @@
 {
-  "42690215": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-11-03T14:01:37.811Z"
-  },
-  "42692826": {
-    "violation": true,
-    "incursions": 8,
-    "checkedAt": "2026-11-03T14:01:37.811Z"
-  },
   "42746503": {
     "violation": false,
     "incursions": 0,
@@ -118,66 +108,6 @@
     "violation": false,
     "incursions": 0,
     "checkedAt": "2026-12-18T12:29:00.595Z"
-  },
-  "4269347a": {
-    "violation": true,
-    "incursions": 17,
-    "checkedAt": "2026-11-03T14:01:37.811Z"
-  },
-  "426914a0": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-11-03T14:01:37.811Z"
-  },
-  "42696e18": {
-    "violation": true,
-    "incursions": 1,
-    "checkedAt": "2026-11-03T14:01:37.811Z"
-  },
-  "42699e74": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-11-03T14:01:37.811Z"
-  },
-  "4269df92": {
-    "violation": true,
-    "incursions": 1,
-    "checkedAt": "2026-11-03T14:01:37.811Z"
-  },
-  "4268fd32": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-11-03T14:01:37.811Z"
-  },
-  "4269164f": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-11-03T14:01:37.811Z"
-  },
-  "426939a4": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-11-03T14:01:37.811Z"
-  },
-  "426907af": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-11-03T14:01:37.811Z"
-  },
-  "426922bb": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-11-03T14:01:37.811Z"
-  },
-  "426907ea": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-11-03T14:01:37.811Z"
-  },
-  "426912ab": {
-    "violation": true,
-    "incursions": 2,
-    "checkedAt": "2026-11-03T14:01:37.811Z"
   },
   "426a1d53": {
     "violation": false,
@@ -3278,5 +3208,15 @@
     "violation": false,
     "incursions": 0,
     "checkedAt": "2026-12-18T12:29:00.595Z"
+  },
+  "43094b27": {
+    "violation": false,
+    "incursions": 0,
+    "checkedAt": "2026-12-18T21:50:00.492Z"
+  },
+  "430893bc": {
+    "violation": false,
+    "incursions": 0,
+    "checkedAt": "2026-12-18T21:50:00.492Z"
   }
 }

@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-18T12:29:43.700Z",
-  "totalFiles": 2187,
-  "validFlights": 2187,
+  "generated": "2026-12-18T21:50:07.369Z",
+  "totalFiles": 2188,
+  "validFlights": 2188,
   "flights": [
     {
       "filename": "2026-12-18-ZS-HMB-4308756b.kml",
@@ -10,6 +10,15 @@
       "time": "09:26",
       "owner": "Sport Helicopters",
       "imageUrl": "./aircraft-images/ZS-HMB.jpg",
+      "fileSizeMB": 0.02
+    },
+    {
+      "filename": "2026-12-18-ZT-HOT-43087339.kml",
+      "registration": "ZT-HOT",
+      "date": "2026-12-18",
+      "time": "09:22",
+      "owner": "Cape Town Helicopters",
+      "imageUrl": "./aircraft-images/ZT-HOT.jpg",
       "fileSizeMB": 0.02
     },
     {
