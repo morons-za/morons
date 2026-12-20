@@ -1823,6 +1823,25 @@
       "approve_expires": "2026-12-23T17:03:58.614Z",
       "reject_token": "4e60dbd124e1a721c9246277be7938d10187b32967cb54d1d5e8e0c1bac174d2",
       "reject_expires": "2026-12-23T17:03:58.615Z"
+    },
+    {
+      "flight_id": "43102c8e",
+      "filename": "2026-12-20-ZS-HIE-43102c8e.kml",
+      "registration": "ZS-HIE",
+      "date": "2026-12-20",
+      "time": "14:30",
+      "incursions": 1,
+      "classification": "gap_only",
+      "maxGapKm": 22.54,
+      "avgSegmentKm": 0.35,
+      "totalSegments": 421,
+      "gapCount": 6,
+      "reason": "gap_only_violation",
+      "detected_at": "2026-12-20T17:09:19.295Z",
+      "approve_token": "a2b27634f8b3870a984dcd59804a3a48f1339428a470f74d33f89bd8d79e36cb",
+      "approve_expires": "2026-12-27T17:09:19.295Z",
+      "reject_token": "12558977cfd2afd5219159051e9cedeb31ae95a61de47e10b92140dda4b8fad7",
+      "reject_expires": "2026-12-27T17:09:19.295Z"
     }
   ],
   "decisions": [
