@@ -1,8 +1,17 @@
 {
-  "generated": "2026-12-22T13:50:58.316Z",
-  "totalFiles": 2208,
-  "validFlights": 2208,
+  "generated": "2026-12-22T22:57:36.299Z",
+  "totalFiles": 2209,
+  "validFlights": 2209,
   "flights": [
+    {
+      "filename": "2026-12-22-ZS-HMB-431716c8.kml",
+      "registration": "ZS-HMB",
+      "date": "2026-12-22",
+      "time": "15:17",
+      "owner": "Sport Helicopters",
+      "imageUrl": "./aircraft-images/ZS-HMB.jpg",
+      "fileSizeMB": 0.01
+    },
     {
       "filename": "2026-12-22-ZT-HOT-43161788.kml",
       "registration": "ZT-HOT",
