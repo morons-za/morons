@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-21T14:53:48.271Z",
-  "totalFiles": 2206,
-  "validFlights": 2206,
+  "generated": "2026-12-22T00:21:43.780Z",
+  "totalFiles": 2207,
+  "validFlights": 2207,
   "flights": [
     {
       "filename": "2026-12-21-ZS-HIE-431371ac.kml",
@@ -47,6 +47,15 @@
       "owner": "Sport Helicopters",
       "imageUrl": "./aircraft-images/ZS-HGD.jpg",
       "fileSizeMB": 0.09
+    },
+    {
+      "filename": "2026-12-21-ZS-HMB-43127495.kml",
+      "registration": "ZS-HMB",
+      "date": "2026-12-21",
+      "time": "06:51",
+      "owner": "Sport Helicopters",
+      "imageUrl": "./aircraft-images/ZS-HMB.jpg",
+      "fileSizeMB": 0.04
     },
     {
       "filename": "2026-12-20-ZS-HIE-430fb7f1.kml",
