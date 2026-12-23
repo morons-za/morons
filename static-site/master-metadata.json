@@ -1,8 +1,26 @@
 {
-  "generated": "2026-12-22T22:57:36.299Z",
-  "totalFiles": 2209,
-  "validFlights": 2209,
+  "generated": "2026-12-23T13:33:10.746Z",
+  "totalFiles": 2211,
+  "validFlights": 2211,
   "flights": [
+    {
+      "filename": "2026-12-23-ZT-HOT-431993d1.kml",
+      "registration": "ZT-HOT",
+      "date": "2026-12-23",
+      "time": "09:01",
+      "owner": "Cape Town Helicopters",
+      "imageUrl": "./aircraft-images/ZT-HOT.jpg",
+      "fileSizeMB": 0.03
+    },
+    {
+      "filename": "2026-12-23-ZT-RNW-431956b1.kml",
+      "registration": "ZT-RNW",
+      "date": "2026-12-23",
+      "time": "06:56",
+      "owner": "Cape Town Helicopters",
+      "imageUrl": "./aircraft-images/ZT-RNW.jpg",
+      "fileSizeMB": 0.08
+    },
     {
       "filename": "2026-12-22-ZS-HMB-431716c8.kml",
       "registration": "ZS-HMB",
