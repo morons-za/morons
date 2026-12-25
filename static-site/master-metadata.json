@@ -1,8 +1,17 @@
 {
-  "generated": "2026-12-25T13:34:03.500Z",
-  "totalFiles": 2226,
-  "validFlights": 2226,
+  "generated": "2026-12-25T22:43:21.590Z",
+  "totalFiles": 2227,
+  "validFlights": 2227,
   "flights": [
+    {
+      "filename": "2026-12-25-ZS-HIM-431fa978.kml",
+      "registration": "ZS-HIM",
+      "date": "2026-12-25",
+      "time": "13:13",
+      "owner": "Cape Town Helicopters",
+      "imageUrl": "./aircraft-images/ZS-HIM.jpg",
+      "fileSizeMB": 0.01
+    },
     {
       "filename": "2026-12-25-ZT-RMS-431f8d8f.kml",
       "registration": "ZT-RMS",
