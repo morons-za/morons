@@ -1,9 +1,4 @@
 {
-  "42875563": {
-    "violation": true,
-    "incursions": 2,
-    "checkedAt": "2026-11-12T00:28:55.548Z"
-  },
   "42911640": {
     "violation": false,
     "incursions": 0,
@@ -98,21 +93,6 @@
     "violation": true,
     "incursions": 4,
     "checkedAt": "2026-12-26T21:39:46.515Z"
-  },
-  "4287608a": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-11-12T00:28:55.548Z"
-  },
-  "42876e10": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-11-12T00:28:55.548Z"
-  },
-  "4287a19c": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-11-12T00:28:55.548Z"
   },
   "428a2955": {
     "violation": true,
@@ -3193,5 +3173,65 @@
     "violation": false,
     "incursions": 0,
     "checkedAt": "2026-12-26T21:39:46.515Z"
+  },
+  "4324a6a4": {
+    "violation": true,
+    "incursions": 19,
+    "checkedAt": "2026-12-27T13:01:01.034Z"
+  },
+  "4324bf8c": {
+    "violation": false,
+    "incursions": 0,
+    "checkedAt": "2026-12-27T13:01:01.034Z"
+  },
+  "43247ce5": {
+    "violation": false,
+    "incursions": 0,
+    "checkedAt": "2026-12-27T13:01:01.034Z"
+  },
+  "43248e80": {
+    "violation": false,
+    "incursions": 0,
+    "checkedAt": "2026-12-27T13:01:01.034Z"
+  },
+  "4324bf6b": {
+    "violation": true,
+    "incursions": 1,
+    "checkedAt": "2026-12-27T13:01:01.034Z"
+  },
+  "43250ae7": {
+    "violation": false,
+    "incursions": 0,
+    "checkedAt": "2026-12-27T13:01:01.034Z"
+  },
+  "432530d9": {
+    "violation": false,
+    "incursions": 0,
+    "checkedAt": "2026-12-27T13:01:01.034Z"
+  },
+  "43249c70": {
+    "violation": true,
+    "incursions": 3,
+    "checkedAt": "2026-12-27T13:01:01.034Z"
+  },
+  "43248df8": {
+    "violation": true,
+    "incursions": 6,
+    "checkedAt": "2026-12-27T13:01:01.034Z"
+  },
+  "432483d3": {
+    "violation": true,
+    "incursions": 11,
+    "checkedAt": "2026-12-27T13:01:01.034Z"
+  },
+  "43243f3d": {
+    "violation": false,
+    "incursions": 0,
+    "checkedAt": "2026-12-27T13:01:01.034Z"
+  },
+  "43247da2": {
+    "violation": true,
+    "incursions": 21,
+    "checkedAt": "2026-12-27T13:01:01.034Z"
   }
 }
