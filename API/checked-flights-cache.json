@@ -99,21 +99,6 @@
     "incursions": 0,
     "checkedAt": "2026-12-28T16:12:19.794Z"
   },
-  "42923e92": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-11-14T22:15:32.026Z"
-  },
-  "42925b5a": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-11-14T22:15:32.026Z"
-  },
-  "429259a6": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-11-14T22:15:32.026Z"
-  },
   "4294b3bb": {
     "violation": true,
     "incursions": 10,
