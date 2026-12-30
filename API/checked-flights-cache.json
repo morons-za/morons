@@ -99,16 +99,6 @@
     "incursions": 0,
     "checkedAt": "2026-12-28T16:12:19.794Z"
   },
-  "4295a7d6": {
-    "violation": false,
-    "incursions": 0,
-    "checkedAt": "2026-11-15T22:43:46.946Z"
-  },
-  "4295a879": {
-    "violation": true,
-    "incursions": 1,
-    "checkedAt": "2026-11-15T22:43:46.946Z"
-  },
   "4297e65a": {
     "violation": false,
     "incursions": 0,
@@ -3158,5 +3148,15 @@
     "violation": false,
     "incursions": 0,
     "checkedAt": "2026-12-30T14:02:20.894Z"
+  },
+  "432f6dd9": {
+    "violation": true,
+    "incursions": 10,
+    "checkedAt": "2026-12-30T23:30:20.565Z"
+  },
+  "432f9c85": {
+    "violation": true,
+    "incursions": 4,
+    "checkedAt": "2026-12-30T23:30:20.565Z"
   }
 }
