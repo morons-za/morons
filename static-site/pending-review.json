@@ -1918,6 +1918,25 @@
       "approve_expires": "2027-01-05T14:56:13.694Z",
       "reject_token": "5a94b71fa75886d18e4fb4962bbf422fc1240529fa3b2a072afc80758ccf4618",
       "reject_expires": "2027-01-05T14:56:13.694Z"
+    },
+    {
+      "flight_id": "4332b2b7",
+      "filename": "2026-12-31-ZT-RMS-4332b2b7.kml",
+      "registration": "ZT-RMS",
+      "date": "2026-12-31",
+      "time": "13:45",
+      "incursions": 1,
+      "classification": "gap_only",
+      "maxGapKm": 18.42,
+      "avgSegmentKm": 0.76,
+      "totalSegments": 87,
+      "gapCount": 3,
+      "reason": "gap_only_violation",
+      "detected_at": "2026-12-31T14:19:04.197Z",
+      "approve_token": "0e43d6b0c21498dc703b7fd8b350b1e3fd78295cbe5a572d22deccaf61ce79b2",
+      "approve_expires": "2027-01-07T14:19:04.197Z",
+      "reject_token": "507e0b34c145663779ebb1321688323a1916f5741025a3201daf77fce6dd9b69",
+      "reject_expires": "2027-01-07T14:19:04.197Z"
     }
   ],
   "decisions": [
