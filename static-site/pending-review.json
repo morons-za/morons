@@ -1937,6 +1937,25 @@
       "approve_expires": "2027-01-07T14:19:04.197Z",
       "reject_token": "507e0b34c145663779ebb1321688323a1916f5741025a3201daf77fce6dd9b69",
       "reject_expires": "2027-01-07T14:19:04.197Z"
+    },
+    {
+      "flight_id": "4335726d",
+      "filename": "2027-01-01-ZS-HIE-4335726d.kml",
+      "registration": "ZS-HIE",
+      "date": "2027-01-01",
+      "time": "13:03",
+      "incursions": 3,
+      "classification": "no_track_data",
+      "maxGapKm": 0,
+      "avgSegmentKm": 0,
+      "totalSegments": 0,
+      "gapCount": 0,
+      "reason": "no_track_data",
+      "detected_at": "2027-01-01T14:52:01.032Z",
+      "approve_token": "3fa78d336928e8d15a33e8553f306e524d3fed2bcfd2aed9c5221fe21bc7cc39",
+      "approve_expires": "2027-01-08T14:52:01.032Z",
+      "reject_token": "ba57db96ee5ab132f6075c907ec9c98533579645f61c2996690cb715bdb3b6b2",
+      "reject_expires": "2027-01-08T14:52:01.032Z"
     }
   ],
   "decisions": [
